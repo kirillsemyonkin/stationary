@@ -1,0 +1,30 @@
+[package]
+name = "stationary"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+gloo-utils = "0.2.0"
+gloo-net = "0.6.0"
+gloo-events = "0.2.0"
+wasm-bindgen-futures = "0.4.56"
+gloo-console = "0.3.0"
+
+[dependencies.web-sys]
+version = "0.3.83"
+features = [
+    "Element",
+    "Node",
+    "DomTokenList",
+    "DomParser",
+    "SupportedType",
+    "HtmlAnchorElement",
+    "HtmlButtonElement",
+    "HtmlSpanElement",
+    "HtmlDivElement",
+    "MouseEvent",
+    "NodeList",
+    "MutationObserver",
+    "MutationRecord",
+    "MutationObserverInit",
+]

@@ -1,0 +1,11 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/stationary-client",
+    "crates/stationary-macro",
+]
+
+[workspace.dependencies]
+stationary-client = { path = "crates/stationary-client" }
+stationary-macro = { path = "crates/stationary-macro" }
+typed-builder = "0.23.2"
